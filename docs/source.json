@@ -1,0 +1,25 @@
+{
+  "id": 23340847,
+  "title": "Cubic-residue quadruplets: elliptic formulas and arithmetic fluctuations",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.23340847",
+  "conceptdoi": "10.5281/zenodo.23340846",
+  "publication_date": "2026-10-13",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "CUBIC_QUADRUPLETS_EN.pdf",
+      "url": "https://zenodo.org/api/records/23340847/files/CUBIC_QUADRUPLETS_EN.pdf/content",
+      "size": 454796,
+      "checksum": "md5:cbb2038b002bbc6f80733ce7a7d1b16a",
+      "sha256": "cf293418fcff15185863b444ded8b159f6b0560474cfceefbc3aa4d9ac7f90cf"
+    },
+    {
+      "filename": "cubic_quadruplets_v1_publication.zip",
+      "url": "https://zenodo.org/api/records/23340847/files/cubic_quadruplets_v1_publication.zip/content",
+      "size": 686677,
+      "checksum": "md5:d7f9e7f0ecf4e4e0c8b00a677ed03582",
+      "sha256": "c575de3d3d7b1dd8cfae6b410f308cdd65d56245b348350459dea18c755bc933"
+    }
+  ]
+}

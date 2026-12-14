@@ -1,0 +1,68 @@
+[
+  {
+    "env": "theorem",
+    "source": "cubic_quadruplets_v1_publication/paper/CUBIC_QUADRUPLETS_EN.tex",
+    "start": 168,
+    "end": 189,
+    "labels": [
+      "thm:exact",
+      "eq:exact",
+      "eq:jacobi-form",
+      "eq:twistrelations"
+    ],
+    "caption": "Exact four-window formula",
+    "refs": [],
+    "pdf": "CUBIC_QUADRUPLETS_EN.pdf",
+    "page": 3,
+    "number": "Theorem 1.1",
+    "sha256": "2796ea164832e0cf45bb3450217a28bab20329cb3ac94ea5604a23289f298f39"
+  },
+  {
+    "env": "theorem",
+    "source": "cubic_quadruplets_v1_publication/paper/CUBIC_QUADRUPLETS_EN.tex",
+    "start": 196,
+    "end": 209,
+    "labels": [
+      "thm:moments"
+    ],
+    "caption": "Moments over the actual primes",
+    "refs": [],
+    "pdf": "CUBIC_QUADRUPLETS_EN.pdf",
+    "page": 3,
+    "number": "Theorem 1.2",
+    "sha256": "038bba60170a37b6676515d967bc97cfc7449406a88f0295d187d1ef9e025efb"
+  },
+  {
+    "env": "corollary",
+    "source": "cubic_quadruplets_v1_publication/paper/CUBIC_QUADRUPLETS_EN.tex",
+    "start": 261,
+    "end": 274,
+    "labels": [
+      "thm:fourpositions",
+      "eq:fouridentity",
+      "eq:pair"
+    ],
+    "caption": "Four-position correlation; Greene--Lennon",
+    "refs": [],
+    "pdf": "CUBIC_QUADRUPLETS_EN.pdf",
+    "page": 4,
+    "number": "Corollary 2.1",
+    "sha256": "178df05520c1ac0d71f61166702826b0182f2cfcb88bc0d17b7f62989da5f17d"
+  },
+  {
+    "env": "lemma",
+    "source": "cubic_quadruplets_v1_publication/paper/CUBIC_QUADRUPLETS_EN.tex",
+    "start": 726,
+    "end": 737,
+    "labels": [
+      "lem:averages",
+      "eq:monomial"
+    ],
+    "caption": "Fixed-object twisted averages",
+    "refs": [],
+    "pdf": "CUBIC_QUADRUPLETS_EN.pdf",
+    "page": 9,
+    "number": "Lemma 6.1",
+    "sha256": "144d3caae3165d908bddb72d111d0101363a56a3d9545c639596eacbbf3e125d"
+  }
+]
