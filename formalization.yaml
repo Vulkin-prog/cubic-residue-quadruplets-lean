@@ -1,0 +1,68 @@
+version: v0.4
+project:
+  name: Cubic quadruplets and prime moments through degree four
+  description: Exact four-window formula and four-position identity over finite fields by elementary
+    character transport. The actual dyadic moment rows are proved from specified twisted averages. Their
+    analytic inputs remain open.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+sources:
+- title: 'Cubic-residue quadruplets: elliptic formulas and arithmetic fluctuations'
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.23340847
+  type: paper
+  relationship: formalizes
+  location: Theorems 1.1 and 1.2, Corollary 2.1, the dyadic unweighting step of Lemma 6.1 and the certificate
+    criterion in Section 8.
+  note: Partial coverage. Theorem 1.1 and Corollary 2.1 are proved. Theorem 1.2 is conditional on the
+    explicit degree-one specialization of the twisted-average lemma.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Check the exact formula including boundary terms, identify simplifications and retain
+      a distinct analytic proof boundary for prime limits.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: Agent cross-check with the article, independent computations of all three long words, replay
+    of the archived point-order data and independent finite-field tests of the new argument.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - An elementary finite-field transport replaces the isogeny argument. Direct vertical fibres give the
+    CM traces. Neither change requires analytic hypotheses.
+  - Theorem 1.2 is conditional on PrimeTwists over both orientations of the actual split rational primes.
+    The weighted-to-unweighted step is proved. The automorphic prime number theorems and their specialization
+    from all good places in Lemma 6.1 remain open.
+  - The moments are complex limits of real observables. Both centre conventions and the half-open real
+    cutoffs are retained.
+  - The finite code runs and examples are external evidence. The auxiliary geometric, automorphic and
+    longer-window discussions are outside the full proof scope.

@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CubicQuadruplets.Results.exists_cubic",
+    "CubicQuadruplets.Results.orientation",
+    "CubicQuadruplets.Results.transport",
+    "CubicQuadruplets.Results.four_position",
+    "CubicQuadruplets.Results.opposite_trace",
+    "CubicQuadruplets.Results.four_pair",
+    "CubicQuadruplets.Results.chi_triple",
+    "CubicQuadruplets.Results.cm_trace",
+    "CubicQuadruplets.Results.exact_jacobi",
+    "CubicQuadruplets.Results.exact_formula",
+    "CubicQuadruplets.Results.twists",
+    "CubicQuadruplets.Results.conditional",
+    "CubicQuadruplets.Results.angles",
+    "CubicQuadruplets.Results.half_count",
+    "CubicQuadruplets.Results.order_certificate",
+    "CubicQuadruplets.Results.family_exists",
+    "CubicQuadruplets.Results.twisted_of_weighted",
+    "CubicQuadruplets.Results.prime_twists_of_weighted",
+    "CubicQuadruplets.Results.density_rows",
+    "CubicQuadruplets.Results.prime_moments"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,80 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3860\n[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 82735\nchecked 41872 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 41875 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 41875 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 1.2s (index 0.0s), check 8.8s\ncon-leche: stats: check pool: 8.896s wall, 5 workers, 41875 records, busy 42.673s (95.9%); tail 0.457s after the last start, 5 busy then, 0.539s worker-time in it (23.5%)\ncon-leche: stats: peak RSS 0.41 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["CubicQuadruplets.Results.exists_cubic",
+    "CubicQuadruplets.Results.orientation",
+    "CubicQuadruplets.Results.transport",
+    "CubicQuadruplets.Results.four_position",
+    "CubicQuadruplets.Results.opposite_trace",
+    "CubicQuadruplets.Results.four_pair",
+    "CubicQuadruplets.Results.chi_triple",
+    "CubicQuadruplets.Results.cm_trace",
+    "CubicQuadruplets.Results.exact_jacobi",
+    "CubicQuadruplets.Results.exact_formula",
+    "CubicQuadruplets.Results.twists",
+    "CubicQuadruplets.Results.conditional",
+    "CubicQuadruplets.Results.angles",
+    "CubicQuadruplets.Results.half_count",
+    "CubicQuadruplets.Results.order_certificate",
+    "CubicQuadruplets.Results.family_exists",
+    "CubicQuadruplets.Results.twisted_of_weighted",
+    "CubicQuadruplets.Results.prime_twists_of_weighted",
+    "CubicQuadruplets.Results.density_rows",
+    "CubicQuadruplets.Results.prime_moments"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [6172/6230] Built CubicQuadruplets.Model (2.2s)\n✔ [6174/6230] Built CubicQuadruplets.Character (1.8s)\n✔ [6176/6230] Built CubicQuadruplets.Quadratic (1.7s)\n✔ [6178/6230] Built CubicQuadruplets.Mobius (1.0s)\n✔ [6180/6230] Built CubicQuadruplets.Chebyshev (2.1s)\n✔ [6182/6230] Built CubicQuadruplets.Mixed (1.5s)\n✔ [6184/6230] Built CubicQuadruplets.Parameters (1.8s)\n✔ [6186/6230] Built CubicQuadruplets.Four (1.6s)\n✔ [6188/6230] Built CubicQuadruplets.CM (1.5s)\n✔ [6190/6230] Built CubicQuadruplets.Sectors (1.4s)\n✔ [6192/6230] Built CubicQuadruplets.Boundary (2.2s)\n✔ [6194/6230] Built CubicQuadruplets.Partitions (1.9s)\n✔ [6196/6230] Built CubicQuadruplets.Exact (1.3s)\n✔ [6198/6230] Built CubicQuadruplets.Conditional (1.3s)\n✔ [6200/6230] Built CubicQuadruplets.Averages (1.2s)\n✔ [6202/6230] Built CubicQuadruplets.Walk (2.2s)\n✔ [6204/6230] Built CubicQuadruplets.Twist (1.9s)\n✔ [6206/6230] Built CubicQuadruplets.Moments (1.5s)\n✔ [6208/6230] Built CubicQuadruplets.Perturb (1.5s)\n✔ [6210/6230] Built CubicQuadruplets.Angle (1.7s)\n✔ [6212/6230] Built CubicQuadruplets.PrimeSteps (1.9s)\n✔ [6214/6230] Built CubicQuadruplets.FourthBound (1.5s)\n✔ [6216/6230] Built CubicQuadruplets.PrimeLaw (1.2s)\n✔ [6218/6230] Built CubicQuadruplets.Unweight (1.6s)\n✔ [6220/6230] Built CubicQuadruplets.Certificates (1.7s)\n✔ [6222/6230] Built CubicQuadruplets.Scan (1.6s)\n✔ [6224/6230] Built CubicQuadruplets.Weighted (2.4s)\n✔ [6226/6230] Built CubicQuadruplets (977ms)\n✔ [6228/6230] Built Solution (1.6s)\nBuild completed successfully (6230 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [4845/4847] Built Challenge (2.2s)\nwarning: Challenge.lean:179:8: declaration uses `sorry`\nwarning: Challenge.lean:182:8: declaration uses `sorry`\nwarning: Challenge.lean:186:8: declaration uses `sorry`\nwarning: Challenge.lean:190:8: declaration uses `sorry`\nwarning: Challenge.lean:195:8: declaration uses `sorry`\nwarning: Challenge.lean:199:8: declaration uses `sorry`\nwarning: Challenge.lean:205:8: declaration uses `sorry`\nwarning: Challenge.lean:210:8: declaration uses `sorry`\nwarning: Challenge.lean:216:8: declaration uses `sorry`\nwarning: Challenge.lean:224:8: declaration uses `sorry`\nwarning: Challenge.lean:232:8: declaration uses `sorry`\nwarning: Challenge.lean:239:8: declaration uses `sorry`\nwarning: Challenge.lean:249:8: declaration uses `sorry`\nwarning: Challenge.lean:257:8: declaration uses `sorry`\nwarning: Challenge.lean:264:8: declaration uses `sorry`\nwarning: Challenge.lean:270:8: declaration uses `sorry`\nwarning: Challenge.lean:273:8: declaration uses `sorry`\nwarning: Challenge.lean:278:8: declaration uses `sorry`\nwarning: Challenge.lean:283:8: declaration uses `sorry`\nwarning: Challenge.lean:288:8: declaration uses `sorry`\nBuild completed successfully (4847 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

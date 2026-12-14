@@ -1,0 +1,1902 @@
+{
+  "CubicQuadruplets.Admissible": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "abbrev"
+  },
+  "CubicQuadruplets.Cubic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.Family": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "abbrev"
+  },
+  "CubicQuadruplets.Functional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.HasMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.HasMean.add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.HasMean.change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.HasMean.scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.HasMean.sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.L_cross": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mobius.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_dilate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_inv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_nonsquare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_sq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.L_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.P": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.PrimeTwists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.Regimes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Moments.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.Results.angles": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.chi_triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.cm_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.conditional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.density_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.exact_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.exact_jacobi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.exists_cubic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.family_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.four_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.four_position": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.half_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.opposite_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.order_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.orientation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.prime_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.prime_twists_of_weighted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.twisted_of_weighted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Results.twists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.Twisted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.WeightedInput": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.angle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.angle_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Angle.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.angles": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Angle.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.beta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.beta_inv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Partitions.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.cast_nonzero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Boundary.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.chi_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mobius.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.chi_square_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.chi_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.chi_trichotomy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.chi_triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mobius.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.class_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Moments.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.cm_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Exact.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.cm_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/CM.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.colour_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Conditional.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.combined": {
+    "axioms": [],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.complementary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.conditional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Conditional.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.conditional_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Moments.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.conj_chi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.coord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.corrected_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.count_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Boundary.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.cube_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.cube_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Conditional.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.cube_nonzero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Twist.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.cube_reduce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Twist.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.cube_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.density_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.disc_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Parameters.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.discr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.discriminants": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Certificates.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.distinct_sites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Partitions.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.down": {
+    "axioms": [],
+    "file": "CubicQuadruplets/Walk.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.equalFour": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.eta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.eta_cube": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.even_chi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.exact_formula": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Exact.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.exact_jacobi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Exact.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.exists_cubic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Conditional.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.family_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.fibre_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.fluctuation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.forget_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.four_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Four.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.four_position": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Four.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.fourth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Sectors.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.fourth_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/FourthBound.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.fractional_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Four.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.full_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Boundary.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.gamma": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.half_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Scan.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.inv_chi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.iterate_form": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Walk.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.jacobi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.jacobi_linear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/CM.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.jacobi_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Angle.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.logSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.log_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Unweight.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.loss_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mixed.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.loss_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mixed.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.match3": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Sectors.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.match_chi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Sectors.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.mean_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mean_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Perturb.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mean_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Moments.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mean_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mean_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Averages.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mem_primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mem_routes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Weighted.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.minus_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Character.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.missing_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Sectors.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mixed.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.mixed_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mixed.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mobius_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mobius.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.mobius_values": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mobius.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.moment_of_functional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Walk.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.no_indeterminacy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Parameters.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.nonsplit_inj": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.nonsplit_map": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.norm_angle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Angle.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.num_routes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Weighted.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.opposite_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mixed.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.orbit_labels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Scan.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.order_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Certificates.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.ordinary_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Sectors.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.orient_cubic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.orientation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Conditional.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.oriented": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.paired_regimes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.paired_select": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeSteps.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.param": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.param_diff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Parameters.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.param_regular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Parameters.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.partitions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Partitions.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.pencil_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Parameters.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.pencil_disc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Parameters.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.pencil_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Four.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.places": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.points": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.pointwise_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/FourthBound.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.population_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Moments.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.power_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Perturb.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.primeClass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.primeFact": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "instance"
+  },
+  "CubicQuadruplets.prime_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeLaw.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.prime_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeLaw.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.prime_twists_of_weighted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Weighted.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.projective_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.projector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Twist.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.q": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.quadratic_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.quartic_mixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mixed.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.quartic_trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mixed.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.rank_cases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Weighted.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.real_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/FourthBound.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.reflect_start": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Scan.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.remove_correction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Perturb.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.remove_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Unweight.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.root_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Angle.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.root_sq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Angle.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.routes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Weighted.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.row": {
+    "axioms": [],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.scaledMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Unweight.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.sector_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Exact.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.sectors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Sectors.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.select": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Moments.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.semiconjugacy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.shift_primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/PrimeLaw.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.single_pole": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Mobius.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.small_traces": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Certificates.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.split_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Boundary.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.split_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.split_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Certificates.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.square_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.start": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Boundary.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.stratum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Twist.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.sum_homothety": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Four.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.summed_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/FourthBound.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.symmTrace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.symm_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Walk.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.t": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.tensor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.third_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Partitions.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Sectors.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.trace": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.trace_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Quadratic.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.transport": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Chebyshev.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.twist_select": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Twist.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.twist_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Twist.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.twisted_of_weighted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Weighted.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.twists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/CM.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.unique_multiple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Certificates.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.vertical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/CM.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.walk": {
+    "axioms": [],
+    "file": "CubicQuadruplets/Walk.lean",
+    "kind": "def"
+  },
+  "CubicQuadruplets.walk_row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Moments.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.walk_values": {
+    "axioms": [],
+    "file": "CubicQuadruplets/Walk.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.weighted_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Moments.lean",
+    "kind": "theorem"
+  },
+  "CubicQuadruplets.windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "CubicQuadruplets/Model.lean",
+    "kind": "def"
+  }
+}

@@ -1,0 +1,10 @@
+Cubic residue quadruplets
+Brice Pouly
+
+The paper, mathematical parameters and certificate data are from
+https://doi.org/10.5281/zenodo.23340847, by Brice Pouly, under
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The included numerical evidence
+was regenerated. The public release and its source files are unchanged.
+
+The software in this repository is distributed under Apache-2.0.

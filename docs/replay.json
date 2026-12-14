@@ -1,0 +1,55 @@
+{
+  "sha256": "c575de3d3d7b1dd8cfae6b410f308cdd65d56245b348350459dea18c755bc933",
+  "small": {
+    "primes": 207,
+    "traces": 1242,
+    "direct": 207
+  },
+  "illustrations": [
+    {
+      "p": 1000033,
+      "count": 36876,
+      "certificates": 6,
+      "direct": true
+    },
+    {
+      "p": 4294967197,
+      "count": 159072704,
+      "certificates": 6,
+      "direct": false
+    },
+    {
+      "p": 4294967311,
+      "count": 159072584,
+      "certificates": 6,
+      "direct": false
+    }
+  ],
+  "packets": [
+    {
+      "p": 1000033,
+      "k": 13,
+      "traces": 319,
+      "holes": -18,
+      "packet": 438273,
+      "contribution": "-148373/531441"
+    },
+    {
+      "p": 4294967197,
+      "k": 21,
+      "traces": 1158,
+      "holes": -6129,
+      "packet": -108879048,
+      "contribution": "36273779/3486784401"
+    },
+    {
+      "p": 4294967311,
+      "k": 21,
+      "traces": 1148,
+      "holes": 1620,
+      "packet": 130803933,
+      "contribution": "-43623131/3486784401"
+    }
+  ],
+  "checked_orders": 2643
+}
